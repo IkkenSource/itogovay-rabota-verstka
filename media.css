@@ -1,0 +1,137 @@
+@media only screen and (max-width: 768px) {
+    .hero {
+        position: relative;
+    }
+    
+    .main-photo {
+        opacity: 20%;
+        position: absolute;
+        right: 0;
+    }
+
+    .advantages {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .adventage {
+        max-width: 728px;
+        width: 100%;
+    }
+
+    .foot {
+        flex-direction: column;
+    }
+
+    .work-expirience {
+        max-width: 728px;
+    }
+
+    .job-list {
+        max-width: 393px;
+    }
+
+    .job-list h3 {
+        font-size: 13px;
+    }
+
+    .company {
+        font-size: 13px;
+    }
+
+    .position {
+        font-size: 10px;
+    }
+
+    .about-me {
+        max-width: 474px;
+        width: 100%;
+        gap: 0px;
+        left: 152px;
+        top: 92px;
+    }
+
+    .photo-me img {
+        max-width: 132px;
+        width: 100%;
+    }
+
+    .short-discription {
+        max-width: 180px;
+    }
+
+    .my-name {
+        font-size: 22px;
+    }
+
+    .discription {
+        font-size: 8px;
+    }
+
+    .write-action {
+        max-width: 77px;
+    }
+
+    .button-write {
+        font-size: 6px;
+    }
+
+    .item {
+        max-width: 159px;
+        width: 100%;
+        margin-right: 0px;
+        padding: 32px;
+        margin-top: 29px;
+    }
+
+    .project-photo img {
+        max-width: 123px;
+    }
+
+    .project-name {
+        font-size: 20px;
+    }
+
+    .project-discription {
+        font-size: 9px;
+    }
+
+    .show-project {
+        max-width: 85px;
+    }
+
+    .watch-one {
+        font-size: 9px;
+    }
+
+    .show-paragraf {
+        margin-left: 435px;
+    }
+
+    .faq-name {
+        font-size: 24px;
+    }
+
+    .tarifs {
+        max-width: 728px;
+        width: 100%;
+    }
+
+    .tarif {
+        max-width: 348px;
+    }
+}
+
+
+
+
+
+
+
+
+
+    @media only screen and (max-width: 440px) {
+        .main-photo {
+            right: 0;
+        }
+    }
